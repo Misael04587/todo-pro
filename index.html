@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>todo-pro</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+     <main class="app">
+    <header class="header">
+      <h1>🔥 To-Do PRO</h1>
+      <p>Productividad sin excusas</p>
+    </header>
+
+    <!-- INPUT -->
+    <section class="add-task">
+      <input type="text" id="taskinput" placeholder="Escribe una tarea..." autocomplete="off">
+      <button id="taskbtn">Agregar</button>
+    </section>
+
+    <!-- FILTROS -->
+    <section class="filters">
+      <button class="filter active" id="all">Todas</button>
+      <button class="filter" id="pending">Pendientes</button>
+      <button class="filter" id="completed">Completadas</button>
+    </section>
+
+    <!-- LISTA -->
+    <section class="tasks-container">
+      <ul id="tasklist">
+        <!-- JS renderiza aquí -->
+      </ul>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="counters">
+        <span>Total: <strong id="totalCount">0</strong></span>
+        <span>✔ <strong id="completedCount">0</strong></span>
+        <span>⏳ <strong id="pendingCount">0</strong></span>
+      </div>
+    </footer>
+  </main>
+
+
+</body>
+<script src="main.js"></script>
+</html>

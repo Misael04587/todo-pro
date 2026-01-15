@@ -1,0 +1,195 @@
+/* RESET */
+*::selection{
+    background: none;
+    color: none;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* BACKGROUND */
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+/* APP CARD */
+.app {
+  width: 100%;
+  max-width: 420px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+/* HEADER */
+.header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.header p {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+/* ADD TASK */
+.add-task {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.add-task input {
+  flex: 1;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+}
+
+.add-task button {
+  padding: 12px 18px;
+  border-radius: 12px;
+  border: none;
+  background: #00d2ff;
+  background: linear-gradient(135deg, #00d2ff, #3a7bd5);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s;
+}
+
+.add-task button:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* FILTERS */
+.filters {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.filter {
+  flex: 1;
+  margin: 0 4px;
+  padding: 8px;
+  border-radius: 10px;
+  border: none;
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: all 600ms ease;
+}
+
+.activo{
+    background: rgba(255, 255, 255, 0.35);
+}
+
+.filter:hover {
+  transform: scale(1.1);
+}
+
+/* TASK LIST */
+.tasks-container {
+  max-height: 300px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.tasks-container::-webkit-scrollbar {
+  width: 6px;
+}
+
+.tasks-container::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.3);
+  border-radius: 4px;
+}
+
+#tasklist {
+  list-style: none;
+}
+
+/* TASK ITEM */
+.task {
+  background: rgba(255,255,255,0.12);
+  border-radius: 14px;
+  padding: 12px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  transition: background 0.2s;
+}
+
+.task-item{
+    color: white;
+    font-size: 20px;
+    font-family: comic sans ms;
+    cursor: pointer;
+}
+
+.task-itemhecho{
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+
+.task:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+.task-text {
+  flex: 1;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.task.completed .task-text {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* DELETE BTN */
+.delete-btn {
+  margin-left: 13px;
+  background: transparent;
+  border: none;
+  color: #ff6b6b;
+  font-size: 1.1rem;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+/* FOOTER */
+.footer {
+  margin-top: 18px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255,255,255,0.2);
+}
+
+.counters {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  opacity: 0.9;
+}
